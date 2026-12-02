@@ -1,0 +1,19 @@
+{
+  "name": "OreVision",
+  "namespace": "DSH",
+  "version_number": "1.1.0",
+  "description": "Reveals every ore tile (iron / water / cobalt) plus every special chamber (gadget, relic, relic switch, power core) on the whole map instead of only the tiles bordering your tunnels.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": ["DSH"],
+      "optional_dependencies": [],
+      "load_before": [],
+      "incompatibilities": [],
+      "compatible_mod_loader_version": ["7.0.0"],
+      "compatible_game_version": ["5.0.8.14"],
+      "config_schema": {}
+    }
+  }
+}

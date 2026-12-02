@@ -1,0 +1,19 @@
+{
+  "name": "ShowModding",
+  "namespace": "Fish",
+  "version_number": "1.0.0",
+  "description": "Forces the native Modding button visible on the title screen of Dome Keeper v5.",
+  "website_url": "",
+  "dependencies": [],
+  "extra": {
+    "godot": {
+      "authors": ["Fish"],
+      "optional_dependencies": [],
+      "load_before": [],
+      "incompatibilities": [],
+      "compatible_mod_loader_version": ["7.0.0"],
+      "compatible_game_version": ["5.0.8.14"],
+      "config_schema": {}
+    }
+  }
+}

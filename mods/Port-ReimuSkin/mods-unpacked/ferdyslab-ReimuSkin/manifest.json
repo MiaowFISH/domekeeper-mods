@@ -1,0 +1,21 @@
+{
+	"name": "ReimuSkin",
+	"namespace": "ferdyslab",
+	"version_number": "1.0.1",
+	"description": "Adds Hakurei Reimu skin to Assessor",
+	"website_url": "",
+	"dependencies": [],
+	"extra": {
+		"godot": {
+			"authors": ["ferdyslab"],
+			"tags": ["v5", "skin", "assessor", "touhou"],
+			"description_rich": "Adds Hakurei Reimu skin to Assessor, ported to Dome Keeper 5.0.8.14",
+			"optional_dependencies": [],
+			"load_before": [],
+			"incompatibilities": [],
+			"compatible_mod_loader_version": ["7.0.0"],
+			"compatible_game_version": ["5.0.8.14"],
+			"config_schema": {}
+		}
+	}
+}
